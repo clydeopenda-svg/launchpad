@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Teammate prototype: a separate repo, also listed in .gitignore.
+    "LaunchPad-Oxygene/**",
   ]),
 ]);
 
